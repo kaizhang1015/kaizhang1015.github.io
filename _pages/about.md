@@ -1,13 +1,40 @@
 ---
 permalink: /
-title: "Welcome to my personalpage"
+title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-My name is Kai Zhang.  
-I am currently a first year PhD student in [AMBS](https://www.alliancembs.manchester.ac.uk/), 
-[University of Manchester](https://www.manchester.ac.uk/).
-My supervisor is [Professor Ser-Huang Poon](https://research.manchester.ac.uk/en/persons/ser-huang.poon).
+I am a third-year PhD student in Finance at 
+[Alliance Manchester Business School](https://www.alliancembs.manchester.ac.uk/),
+[The University of Manchester](https://www.manchester.ac.uk/).
+
+My supervisors are 
+[Professor Ser-Huang Poon](https://research.manchester.ac.uk/en/persons/ser-huang.poon)
+and [Eghbal Rahimikia](https://www.rahimikia.com/).
+
+My research interests include empirical asset pricing,
+derivatives, machine learning, and financial textual analysis.
+
+## Working Papers
+
+- **When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis**  
+  Eghbal Rahimikia, Kai Zhang, and Ser-Huang Poon (2026).  
+  [SSRN](https://doi.org/10.2139/ssrn.7825304)
+
+## Teaching
+
+Teaching Assistant, Alliance Manchester Business School,
+The University of Manchester.
+
+**2026–2027**
+
+- BMAN30091 Financial Derivatives (Semester 1)
+- BMAN23000 (A/B/C) and BMAN20651 Foundations of Finance (Full Year)
+
+**2025–2026**
+
+- BMAN30091 Financial Derivatives (Semester 1)
+- BMAN63012 Interest Rate Derivatives (Semester 2)
