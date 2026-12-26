@@ -18,6 +18,12 @@ and [Eghbal Rahimikia](https://www.rahimikia.com/).
 My research interests include empirical asset pricing,
 derivatives, machine learning, and financial textual analysis.
 
+## Education
+
+- **The University of Manchester** — PhD in Finance (2024–Present)
+- **The University of Manchester** — MSc in Mathematical Finance (2022–2023)
+- **Henan University** — Financial Mathematics (2018–2022)
+
 ## Working Papers
 
 - **When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis**  
