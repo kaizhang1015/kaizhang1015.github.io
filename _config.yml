@@ -27,8 +27,9 @@ author:
   bio              : "PhD Student in Finance"# "Short biography for the left-hand sidebar"
   location         : "Manchester, UK"
   employer         : "AMBS, University of Manchester"
-  # uri              : # URL
   email            : "kai.zhang-13@postgrad.manchester.ac.uk" 
+  orcid            : "https://orcid.org/0009-0005-0660-9639"
+  ssrn             : "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7359541"
 
   # Academic websites
   # arxiv            : # URL - Update with the correct link to your
