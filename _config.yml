@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Kai Zhang PersonalPage"
+title                    : "Kai Zhang"
 title_separator          : "-"
 name                     : &name "Kai Zhang"
 description              : &description ""
@@ -24,7 +24,7 @@ author:
   avatar           : "myphoto.jpg"
   name             : "Kai Zhang"
   pronouns         : # example: "she/her"  
-  bio              : # "Short biography for the left-hand sidebar"
+  bio              : "PhD Student in Finance"# "Short biography for the left-hand sidebar"
   location         : "Manchester, UK"
   employer         : "AMBS, University of Manchester"
   # uri              : # URL
