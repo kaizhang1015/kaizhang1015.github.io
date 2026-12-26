@@ -13,7 +13,7 @@ I am a third-year PhD student in Finance at
 
 My supervisors are 
 [Professor Ser-Huang Poon](https://research.manchester.ac.uk/en/persons/ser-huang.poon)
-and [Eghbal Rahimikia](https://www.rahimikia.com/).
+and [Dr. Eghbal Rahimikia](https://www.rahimikia.com/).
 
 My research interests include empirical asset pricing,
 derivatives, machine learning, and financial textual analysis.
